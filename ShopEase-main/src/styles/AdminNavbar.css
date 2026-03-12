@@ -1,0 +1,37 @@
+.admin-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0f172a;
+  color: white;
+  padding: 15px 40px;
+}
+
+.admin-logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.admin-links {
+  display: flex;
+  gap: 20px;
+}
+
+.admin-link {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+}
+
+.admin-link:hover {
+  color: #38bdf8;
+}
+
+.logout-btn {
+  background: crimson;
+  border: none;
+  padding: 6px 14px;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}

@@ -1,0 +1,50 @@
+.admin-page {
+  padding: 40px;
+}
+
+.admin-nav {
+  margin: 20px 0;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-btn.active {
+  background: #38bdf8;
+  color: white;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.admin-table th {
+  background: #f1f5f9;
+}
+
+.remove-btn {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.remove-btn:hover {
+  background: darkred;
+}

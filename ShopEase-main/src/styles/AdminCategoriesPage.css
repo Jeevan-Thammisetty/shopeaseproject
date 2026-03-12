@@ -1,0 +1,75 @@
+.admin-page {
+  padding: 40px;
+}
+
+.admin-nav {
+  margin: 20px 0;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  margin-right: 10px;
+  border: none;
+  background: #e2e8f0;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.nav-btn.active {
+  background: #38bdf8;
+  color: white;
+}
+
+.category-add {
+  margin-bottom: 20px;
+}
+
+.category-add input {
+  padding: 8px;
+  width: 250px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.add-btn {
+  padding: 8px 14px;
+  background: #38bdf8;
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.add-btn:hover {
+  background: #0284c7;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th,
+.admin-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.admin-table th {
+  background: #f1f5f9;
+}
+
+.delete-btn {
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.delete-btn:hover {
+  background: darkred;
+}
